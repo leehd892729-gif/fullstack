@@ -1,0 +1,52 @@
+재고 관리 시스템 백엔드 작업 목록 (1단계)
+요청 2: 프로젝트 설정 및 기준정보 관리
+    의존성 추가 (JPA, Data Rest, MariaDB)
+    거래처(Partner) 구현
+        엔티티 & 리포지토리
+        서비스 (CRUD, Soft Delete, 중복 체크)
+        컨트롤러 (REST API)
+        DTO
+    품목(Item) 구현
+        엔티티 & 리포지토리
+        서비스 (CRUD, 창고 관련 로직 플레이스홀더)
+        컨트롤러
+        DTO
+    업무수행자(Worker/User) 구현
+        엔티티 & 리포지토리
+        서비스
+        컨트롤러
+        DTO
+요청 3: 테스트 데이터 준비
+    data.sql 생성 및 예제 데이터 추가
+        거래처 (23개 이상)
+        품목 (50개 이상)
+        업무수행자 (13명 이상)
+요청 4: 기준정보 테스트
+    Postman을 이용한 CRUD 테스트
+    중복 체크 검증
+    Soft Delete 검증
+요청 5: 상태정보 관리
+    창고(Warehouse) 구현
+    품목구성(ItemComposition/BOM) 구현
+    품목 서비스에 창고 생성 훅 추가
+    상태정보 테스트 데이터
+요청 6: 사건정보 엔티티
+    엔티티 & 리포지토리 생성:
+        PartnerOrder, OrderItem (주문 관련)
+        InventoryManagement, WorkReport, OutsourcingDelivery (재고 관련)
+        InventoryHistory (이력 관련)
+요청 7: 주문 관리 구현
+    주문 관리 구현 (수주, 발주)
+    주문 관리 테스트
+요청 8: 재고 관리 구현
+    재고 관리 액션 구현 (납품, 판매, 입고, 작업일보 등)
+    재고 관리 테스트
+요청 9: 재고 이력 구현
+    이력 기록 구현
+    강제 입출력(Force Adjustment) 구현
+    이력 테스트
+요청 10: 통계
+    통계 테스트용 SQL 덤프 준비
+    통계 API 구현 (기본)
+요청 11: 보안
+    Spring Security + JWT 구현
